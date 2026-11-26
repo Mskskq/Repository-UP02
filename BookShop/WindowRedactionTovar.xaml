@@ -1,0 +1,37 @@
+﻿<Window x:Class="BookShop.WindowRedactionTovar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BookShop"
+        mc:Ignorable="d"
+        Title="WindowRedactionTovar" Height="450" Width="500" Loaded="Window_Loaded">
+    <Grid>
+        <Image x:Name="TovarImage" HorizontalAlignment="Left" Height="300" Margin="30,30,0,0" VerticalAlignment="Top" Width="200"/>
+        <TextBox x:Name="NameTextBox" HorizontalAlignment="Left" Margin="241,56,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="122" Height="24"/>
+        <Label Content="Наименование товара" HorizontalAlignment="Left" Margin="236,30,0,0" VerticalAlignment="Top"/>
+        <Label Content="Артикул товара" HorizontalAlignment="Left" Margin="375,30,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="ArtikulTextBox" HorizontalAlignment="Left" Margin="371,56,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="24"/>
+        <TextBox x:Name="OpisanieTextBox" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" VerticalContentAlignment="Top" Margin="241,260,13,103"/>
+        <Label Content="Описание товара:" HorizontalAlignment="Left" Margin="241,234,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="UnitComboBox" DisplayMemberPath="Name" HorizontalAlignment="Left" Margin="241,169,0,0" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Еденица измерения" HorizontalAlignment="Left" Margin="241,143,0,0" VerticalAlignment="Top"/>
+        <Label Content="Колличество товара" HorizontalAlignment="Left" Margin="369,143,0,0" VerticalAlignment="Top" Width="118"/>
+        <TextBox x:Name="CountInStockTextBox" HorizontalAlignment="Left" Margin="369,169,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="122" Height="22" TextChanged="TextBox_TextChanged"/>
+        <Label Content="Категория" HorizontalAlignment="Left" Margin="369,191,0,0" VerticalAlignment="Top"/>
+        <Label Content="Производитель" HorizontalAlignment="Left" Margin="243,191,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="ManafacturerTextBox" HorizontalAlignment="Left" Margin="243,217,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="22"/>
+        <ComboBox x:Name="CategoryComboBox" DisplayMemberPath="Name" HorizontalAlignment="Left" Margin="371,217,0,0" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Цена товара" HorizontalAlignment="Left" Margin="243,80,0,0" VerticalAlignment="Top"/>
+        <Label Content="Скидка товара" HorizontalAlignment="Left" Margin="380,80,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="PriceTextBox" HorizontalAlignment="Left" Margin="241,106,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="122" Height="26"/>
+        <TextBox x:Name="SalesTextBox" HorizontalAlignment="Left" Margin="371,106,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="26"/>
+        <ListBox x:Name="SupplerListBox" DisplayMemberPath="Name" Margin="30,362,263,10"/>
+        <Label Content="Поставщики" HorizontalAlignment="Left" Margin="30,336,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="AcceptEducationButton" Content="Изменить" HorizontalAlignment="Left" Margin="243,362,0,0" VerticalAlignment="Top" Width="248" Height="25" Background="White"/>
+        <Button x:Name="CancelEducationButton" Content="Отменить" HorizontalAlignment="Left" Margin="242,399,0,0" VerticalAlignment="Top" Width="249" Height="25" Background="White"/>
+        <Label Content="Данные о товаре" HorizontalAlignment="Left" Margin="30,4,0,0" VerticalAlignment="Top" FontWeight="Bold"/>
+        <Button x:Name="ChangeImageButton" Content="Сменить фото" HorizontalAlignment="Left" Margin="241,337,0,0" VerticalAlignment="Top" Width="249" BorderBrush="Black" Background="White" Click="ChangeImageButton_Click"/>
+
+    </Grid>
+</Window>
